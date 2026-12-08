@@ -1,9 +1,16 @@
 {
   "pc": {
-    "version": "09bd1f549fb1532a90bb8160b120529eea35d5efa58f74e21c843d785f08a4aa",
+    "version": "8be18a4a7d83b3956dad95461ef9a0accf9530eb18b12eecad45704f6e0e5894",
     "pretty_version": "1.2",
     "renpy_version": "8.5.3.26032601+nightly",
     "rpu_url": "rpu/pc.files.rpu",
-    "rpu_digest": "10d64af9e303e39ba5399737bcbc2c2d58807c262604e7c8df95ddbca853dd22"
+    "rpu_digest": "e35267e1da71e3dcf22392deac90c7ca9513583ce6ab5ea6b659e27b1bfbe292"
+  },
+  "mac": {
+    "version": "dbd6407d3a73a6f288f02809cd0db18b43b4fdabd66c8884c3f765243b40af70",
+    "pretty_version": "1.2",
+    "renpy_version": "8.5.3.26032601+nightly",
+    "rpu_url": "rpu/mac.files.rpu",
+    "rpu_digest": "a48293cc1555c8291457493527a9b2248651c5318d6756a83185197c7a1375ca"
   }
 }
